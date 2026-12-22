@@ -7,6 +7,18 @@
         <language>ko</language>
         <!-- 새 판 항목은 app/release.sh가 이 줄 바로 아래(채널 맨 앞)에 넣는다 -->
         <item>
+            <title>0.1.1</title>
+            <pubDate>Tue, 22 Dec 2026 16:04:14 +0900</pubDate>
+            <link>https://putchamoe.com/handongan/</link>
+            <sparkle:version>75</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink>https://putchamoe.com/handongan-releases/notes/ko/0.1.1.html</sparkle:releaseNotesLink>
+            <sparkle:fullReleaseNotesLink>https://putchamoe.com/handongan-releases/notes/ko/index.html</sparkle:fullReleaseNotesLink>
+            <enclosure url="https://github.com/putchamoe/handongan-releases/releases/download/v0.1.1/Handongan-0.1.1.dmg" type="application/octet-stream" sparkle:edSignature="I/BRtdM6VaOoL6Nc4365ACbRwpdUMMCmaqpT+yH5C3/Y6QgbYQrbt6caBQPnFyQUDx8Fnw5hYaqGxoUdnwNVCA==" length="263362795"/>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Tue, 22 Dec 2026 14:08:30 +0900</pubDate>
             <link>https://putchamoe.com/handongan/</link>
