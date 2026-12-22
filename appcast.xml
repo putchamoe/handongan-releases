@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>한동안 (Handongan)</title>
+        <link>https://putchamoe.com/handongan-releases/appcast.xml</link>
+        <description>한동안 웹 배포판 업데이트 피드</description>
+        <language>ko</language>
+        <!-- 새 판 항목은 app/release.sh가 이 줄 바로 아래(채널 맨 앞)에 넣는다 -->
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Tue, 22 Dec 2026 14:08:30 +0900</pubDate>
+            <link>https://putchamoe.com/handongan/</link>
+            <sparkle:version>69</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink>https://putchamoe.com/handongan-releases/notes/ko/0.1.0.html</sparkle:releaseNotesLink>
+            <sparkle:fullReleaseNotesLink>https://putchamoe.com/handongan-releases/notes/ko/index.html</sparkle:fullReleaseNotesLink>
+            <enclosure url="https://github.com/putchamoe/handongan-releases/releases/download/v0.1.0/Handongan-0.1.0.dmg" type="application/octet-stream" sparkle:edSignature="2YlXQ1xNKdXUrlZWwUHds1xYHOLr1iioE6vt0kJwbgaXrGTQTQ8jrZ7sOWoco20F+22IU8mD3hhP89R3P+zwCg==" length="265932218"/>
+        </item>
+    </channel>
+</rss>
